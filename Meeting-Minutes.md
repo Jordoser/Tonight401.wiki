@@ -7,7 +7,7 @@ Nightlife app – cool/social media-ish
 
 - functionality 
  
-            food places? - low priority  
+            food places? - low priority
     Information is the backbone  
     every club by location  
     specials, djs, type of music, cover  
