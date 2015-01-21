@@ -5,8 +5,8 @@ Jan 16, 2015
 
 Nightlife app – cool/social media-ish
 
-- functionality 
- 
+**- Discussed functionality with client**   
+
     food places? - low priority
     Information is the backbone  
     every club by location  
@@ -16,4 +16,42 @@ Nightlife app – cool/social media-ish
     common chat wall displaying popular  
     prototype to pitch to clients – Graphic design to come later 
  
-Design from an app called Circle  
+    Design from an app called Circle  
+
+**- Showed client picture mockup**  
+
+    http://i.imgur.com/dgEDSaI.gif
+
+**- Questions posed to client**  
+
+   1. What versions of Android/iOS are we supporting?  
+       _android to start_ 
+   2. User Interface. Is there any specific color or design style the client wants?  
+       _White/teal, designers to be brought in if app takes off_
+   3. What structures do they already have, and what should we be responsible for? (ex. Databases, servers) 
+       _No work has been started_  
+   4. Specifics about the login/account system and how it should work  
+       _no login – create own name on every post_  
+   5. To what extent should we work on the dashboard for inputting information? (Should we include full UI or is a simple website “good enough”)  
+       _functional over pretty_  
+   6. How does a bar get their establishment listed in the app?  
+       _Can send requests to be added, but can not sign up themselves_  
+   7. When viewing venues in the city, do we integrate this with a map such as Google maps, or do we simply list the addresses?  
+       _Maps – low priority more list of clubs to start with prototype_  
+   8. Define the need for extensibility in the context of the app  
+     _Quick – response time, Usability, Strong backbone – looking for Scalability_  
+   9. How to display likes?
+       _Looking at deletes instead of likes. Too many deletes will remove a comment (not a priority)/Reddit style voting_
+   10. Security needs?  
+       _Not right now_  
+   11. Spontaneous username = no login page at all?  
+       _No login, Users just type a display name (Later versions to add banning of users)_  
+   12. Where are buttons for posting to bar page or comments?  
+       _Input for comments remain at bottom of screen_  
+   13. Will there be a special interface for bars to use and/or display?  
+       _Website to display the feed for each bar_  
+ 
+**- Questions for the future**  
+
+    How can implement ticket buying functionality?  
+    How do we track these purchases?  
