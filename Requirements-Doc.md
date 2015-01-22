@@ -12,10 +12,10 @@ R02 | As a user, I want to be able to view the venues located in any part of the
 R03 | As a user, I want to see the details of a venue, including drink specials, location and hours of operation. | 3
 R04 | As a user, I want to post comments to a venue’s wall. | 4
 R05 | As a user, I want to post comments without logging in. | 3
-R06 | As a user, I want to be able to change my name whenever I want | 2
+R06 | As a user, I want to be able to change my name whenever I want. | 2
 R07 | As a user, I want to post photos and videos to the venue’s wall. | 5
-R08 | As a user, I want my name and current venue to be posted along with my comment/photo/video | 3
-R09 | As a user, I want my posts to be displayed with the time of the post | 2
+R08 | As a user, I want my name and current venue to be posted along with my comment/photo/video. | 3
+R09 | As a user, I want my posts to be displayed with the time of the post. | 2
 R10 | As a user, I want to “like” a comment/photo/video that has been posted to a venue’s wall. | 3
 R11 | As a user, I want to be able to view the top comments/photos/videos from all venues on a main wall. | 4
 R12 | As an admin, I want to add new venues to the database using a dashboard through a web browser. | 2
@@ -30,19 +30,20 @@ Story | Priority | Points | Iteration
 R01 | High | 0 | 1
 R02 | High | 5 | 1
 R03 | Medium | 3 | 2
-R04 | High | 4 | 1
+R04 | High | 4 | 2
 R05 | Medium | 3 | 2
-R06 | Medium | 2 | 
-R07 | Medium | 5 | 4
-R08 | Medium | 3 | 
-R09 | Medium | 2 |
-R10 | Medium | 3 | 2
-R11 | Low | 4 | 5
+R06 | Low | 4 | 4
+R07 | Medium | 5 | 3
+R08 | Low | 3 | 5
+R09 | Low | 2 | 5
+R10 | Medium | 3 | 4
+R11 | Medium | 4 | 3
 R12 | High | 2 | 1
-R13 | High | 2 | 3
-R14 | Low | 2 | 5
+R13 | High | 2 | 2
+R14 | Low | 2 | 3
 
-
+Story map
+![Story map] (http://i.imgur.com/LKPoh1Y.png)
 ### Storyboarding 
 ![Sample  storyboard] (http://i.imgur.com/dgEDSaI.gif)
 
