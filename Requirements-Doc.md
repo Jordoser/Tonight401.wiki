@@ -10,36 +10,45 @@ ID | User Story | Effort Required
 R01 | As a user, I want the application to run on Android devices. | 0
 R02 | As a user, I want to be able to view the venues located in any part of the city. | 5
 R03 | As a user, I want to see the details of a venue, including drink specials, location and hours of operation. | 3
-R04 | As a user, I want to post comments to a venue’s wall. | 6
+R04 | As a user, I want to post comments to a venue’s wall. | 4
 R05 | As a user, I want to post comments without logging in. | 3
-R06 | As a user, I want to post photos and videos to the venue’s wall. | 5
-R07 | As a user, I want to “like” a comment/photo/video that has been posted to a venue’s wall. | 3
-R08 |As a user, I want to be able to view the top comments/photos/videos from all venues on a main wall. | 4
-R09 | As an admin, I want to add new venues to the database using a dashboard through a web browser. | 2
-R10 | As an admin, I want to edit a venue’s information using a dashboard through a web browser. | 2
-R11 | As an admin, I want to delete a venue from the database using a dashboard through a web browser. | 2
+R06 | As a user, I want to be able to change my name whenever I want | 2
+R07 | As a user, I want to post photos and videos to the venue’s wall. | 5
+R08 | As a user, I want my name and current venue to be posted along with my comment/photo/video | 3
+R09 | As a user, I want my posts to be displayed with the time of the post | 2
+R10 | As a user, I want to “like” a comment/photo/video that has been posted to a venue’s wall. | 3
+R11 | As a user, I want to be able to view the top comments/photos/videos from all venues on a main wall. | 4
+R12 | As an admin, I want to add new venues to the database using a dashboard through a web browser. | 2
+R13 | As an admin, I want to edit a venue’s information using a dashboard through a web browser. | 2
+R14 | As an admin, I want to delete a venue from the database using a dashboard through a web browser. | 2
 
 ### Planning
-Iteration Plan
+Release Plan
 
-Story | Priority | Points | Iteration | Status
------ | -------- | ------ | --------- | ------
+Story | Priority | Points | Iteration 
+----- | -------- | ------ | --------- 
 R01 | High | 0 | 1
 R02 | High | 5 | 1
 R03 | Medium | 3 | 2
-R04 | High | 6 | 1
+R04 | High | 4 | 1
 R05 | Medium | 3 | 2
-R06 | Medium | 5 | 4
-R07 | Medium | 3 | 2
-R08 | Low | 4 | 5
-R09 | High | 2 | 1
-R10 | High | 2 | 3
-R11 | Low | 2 | 5
+R06 | Medium | 2 | 
+R07 | Medium | 5 | 4
+R08 | Medium | 3 | 
+R09 | Medium | 2 |
+R10 | Medium | 3 | 2
+R11 | Low | 4 | 5
+R12 | High | 2 | 1
+R13 | High | 2 | 3
+R14 | Low | 2 | 5
 
 
 ### Storyboarding 
+![Sample  storyboard] (http://i.imgur.com/dgEDSaI.gif)
 
 ### Project Glossary
+App - Application, and in our context, for Android devices. The user can view and interact with the app.  
+Service - In the context of a venue, a service is a non-material product that the venue offers. An example is tickets to an event.  
 Venue - a location where events occur and services are offered. In our context, this usually refers to bars and nightclubs.
 
 ### Project Resources
