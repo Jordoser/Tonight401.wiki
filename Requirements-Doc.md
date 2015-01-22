@@ -55,3 +55,4 @@ Venue - a location where events occur and services are offered. In our context, 
 ### Project Resources
 http://circleapp.com/  
 https://play.google.com/store/apps/details?id=com.discovercircle10&hl=en
+https://parse.com/products/core
