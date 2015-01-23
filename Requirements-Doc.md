@@ -5,7 +5,7 @@ Even though there are many online services that can detail the popularity of any
 
 ### Product Backlog
 
-ID | User Story | Effort Required
+ID | User Story | Story Points
 --- | --------- | ---------------- 
 R01 | As a user, I want the application to run on Android devices. | 0
 R02 | As a user, I want to be able to view the venues located in any part of the city. | 5
