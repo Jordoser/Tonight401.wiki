@@ -21,9 +21,10 @@ R11 | As a user, I want to be able to view the top comments/photos/videos from a
 R12 | As an admin, I want to add new venues to the database using a dashboard through a web browser. | 2
 R13 | As an admin, I want to edit a venue’s information using a dashboard through a web browser. | 2
 R14 | As an admin, I want to delete a venue from the database using a dashboard through a web browser. | 2
+R15 | As a bar owner, I want to be able to hide selected posts on my own wall. | 5
 
 ### Planning
-Release Plan
+###### Release Plan
 
 Story | Priority | Points | Iteration 
 ----- | -------- | ------ | --------- 
@@ -41,9 +42,11 @@ R11 | Medium | 4 | 3
 R12 | High | 2 | 1
 R13 | High | 2 | 2
 R14 | Low | 2 | 3
+R15 | Low (optional) | 5 | 5
 
-Story map
-![Story map] (http://i.imgur.com/LKPoh1Y.png)
+###### Story map  
+[Larger version](http://i.imgur.com/BeRwbmD.png)
+![Story map] (http://i.imgur.com/BeRwbmD.png)
 ### Storyboarding 
 ![Sample  storyboard] (http://i.imgur.com/dgEDSaI.gif)
 
@@ -54,5 +57,5 @@ Venue - a location where events occur and services are offered. In our context, 
 
 ### Project Resources
 http://circleapp.com/  
-https://play.google.com/store/apps/details?id=com.discovercircle10&hl=en
+https://play.google.com/store/apps/details?id=com.discovercircle10&hl=en  
 https://parse.com/products/core
