@@ -22,6 +22,7 @@ R12 | As an admin, I want to add new venues to the database using a dashboard th
 R13 | As an admin, I want to edit a venue’s information using a dashboard through a web browser. | 1
 R14 | As an admin, I want to delete a venue from the database using a dashboard through a web browser. | 1
 R15 | As a bar owner, I want to be able to hide selected posts on my own wall. | 5
+R16 | As a user, I want to be to post to a venue's wall only if I am at that venue's location. | 4
 
 ### Planning
 ###### Release Plan
@@ -43,6 +44,7 @@ R12 | High | 4 | 1
 R13 | High | 1 | 2
 R14 | Low | 1 | 3
 R15 | Low (optional) | 5 | 5
+R16 | Low (optional) | 4 | 5
 
 ###### Story map  
 [Larger version](http://i.imgur.com/BeRwbmD.png)
