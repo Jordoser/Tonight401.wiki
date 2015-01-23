@@ -14,7 +14,7 @@ R04 | As a user, I want to post comments to a venue’s wall. | 4
 R05 | As a user, I want to post comments without logging in. | 3
 R06 | As a user, I want to be able to change my name whenever I want. | 2
 R07 | As a user, I want to post photos and videos to the venue’s wall. | 5
-R08 | As a user, I want my name and current venue to be posted along with my comment/photo/video. | 3
+R08 | As a user, I want my chosen name and current venue to be posted along with my comment/photo/video. | 3
 R09 | As a user, I want my posts to be displayed with the time of the post. | 2
 R10 | As a user, I want to “like” a comment/photo/video that has been posted to a venue’s wall. | 3
 R11 | As a user, I want to be able to view the top comments/photos/videos from all venues on a main wall. | 4
