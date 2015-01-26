@@ -55,3 +55,16 @@ Nightlife app – cool/social media-ish
 
     How can implement ticket buying functionality?  
     How do we track these purchases?  
+
+## Meeting 2
+Jan 23, 2015
+
+**- Finalized Requirements Documentation**  
+    Changed some of the story point values for each of the user stories.  
+    Added a couple of optional user stories.  
+
+**- Began looking at classes required for app**  
+![Classes](https://farm9.staticflickr.com/8566/16186830418_cff4b89485_b.jpg)
+
+**- Future considerations**  
+    Need to ask client how he would like user comments sorted
