@@ -50,10 +50,10 @@ R16 | Low (optional) | 4 | 5
 [Larger version](http://i.imgur.com/BeRwbmD.png)
 ![Story map] (http://i.imgur.com/BeRwbmD.png)
 ### Storyboarding 
-![Sample  storyboard] (http://i.imgur.com/IahaRx2.jpg?1)
-(http://i.imgur.com/LtH2HIS.jpg?1)
-(http://i.imgur.com/5v7kH6M.jpg?1)
-(http://i.imgur.com/4FFh6ET.jpg?1)
+![Sample  storyboard1] (http://i.imgur.com/IahaRx2.jpg?1)
+![Sample  storyboard2] (http://i.imgur.com/LtH2HIS.jpg?1)
+![Sample  storyboard3] (http://i.imgur.com/5v7kH6M.jpg?1)
+![Sample  storyboard4] (http://i.imgur.com/4FFh6ET.jpg?1)
 ### Project Glossary
 Admin - The person managing the database of the application.  
 App - Application, and in our context, for Android devices. The user can view and interact with the app.  
