@@ -35,7 +35,7 @@ R02 | High | 5 | 1
 R03 | Medium | 3 | 2
 R04 | High | 4 | 2
 R05 | Medium | 2 | 2
-R06 | Low | 4 | 4
+R06 | Low | 2 | 4
 R07 | Medium | 5 | 3
 R08 | Low | 3 | 5
 R09 | Low | 2 | 5
@@ -49,8 +49,8 @@ R16 | Low (optional) | 4 | 5
 R17 | Medium | 3 | 4
 
 ###### Story map  
-[Larger version](http://i.imgur.com/BeRwbmD.png)
-![Story map] (http://i.imgur.com/BeRwbmD.png)
+[Larger version](https://docs.google.com/drawings/d/1gvIvi7rD1k35kEW492OmLFlkRliooyck8c3jF1qCwZQ/pub?w=1655&h=2052)
+![Story map] (https://docs.google.com/drawings/d/1gvIvi7rD1k35kEW492OmLFlkRliooyck8c3jF1qCwZQ/pub?w=1655&h=2052)
 ### Storyboarding 
 ![Sample  storyboard1] (http://i.imgur.com/IahaRx2.jpg?1)
 ![Sample  storyboard2] (http://i.imgur.com/LtH2HIS.jpg?1)
