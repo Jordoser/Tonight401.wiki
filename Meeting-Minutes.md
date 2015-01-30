@@ -1,7 +1,7 @@
 # Meeting Minutes
 
 ## Meeting 1
-Client Meeting
+Client Meeting  
 Jan 16, 2015
 
 Nightlife app – cool/social media-ish
@@ -58,7 +58,7 @@ Nightlife app – cool/social media-ish
     How do we track these purchases?  
 
 ## Meeting 2
-Developer Meeting
+Developer Meeting  
 Jan 23, 2015
 
 **- Finalized Requirements Documentation**  
@@ -72,5 +72,5 @@ Jan 23, 2015
     Need to ask client how he would like user comments sorted
 
 ## Meeting 3
-Client Meeting
+Client Meeting  
 Jan 30, 2015
