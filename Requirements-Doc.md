@@ -24,7 +24,7 @@ R14 | As an admin, I want to delete a venue from the database using a dashboard 
 R15 | As a bar owner, I want to be able to hide selected posts on my own wall. | 5
 R16 | As a user, I want to be able to post to a venue's wall only if I am at that venue's location. | 4
 R17 | As a user, I want to be able to post photos only taken from the camera at the current moment. | 3
-R18 | As a user, I want to be able to see the most recent comments posted to a venue's wall at the top of the wall. | 2
+R18 | As a user, I want to be able to see the most recent comments posted to a venue's wall at the top of that wall. | 2
 
 ### Planning
 ###### Release Plan
