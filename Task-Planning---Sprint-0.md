@@ -1,4 +1,4 @@
-## Task Planning - Sprint 0
+
 
 Task | Completed By | Hours
 --- | --------- | ---------------- 
