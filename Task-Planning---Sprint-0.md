@@ -1,5 +1,6 @@
-# Items Complete - Sprint 0
+## Task Planning - Sprint 0
 
-Task | Done By | Hours
+Task | Completed By | Hours
 --- | --------- | ---------------- 
 Storyboarding | Jordan | 3
+Requirements Document | Frank<br>Jeremy<br>Jordan | 7
