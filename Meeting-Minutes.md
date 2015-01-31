@@ -1,9 +1,8 @@
 # Meeting Minutes
-[[Meeting 1|internal-ref]]  
-[[Meeting 2|internal-ref]]  
-[[Meeting 3|internal-ref]]  
-
-[Meeting 1]
+[Meeting 1](#Meeting-1)  
+[Meeting 2](#Meeting-2)  
+[Meeting 3](#Meeting-3) 
+  
 ## Meeting 1
 Client Meeting  
 Jan 16, 2015
