@@ -77,8 +77,15 @@ Jan 30, 2015
 
 **-Showed Storyboards to client**  
     Wants to have web interface developed early  
-    Using Parse for first iteration of placing data in database. Own dashboard to come at later iteration  
+    Using Parse for first iteration of placing data in database.  
+    Own dashboard to come at later iteration  
 
 **-Client went over User Stories**  
-    added user story – Only take photos in the moment, don't add pictures from stored photos on device
+    Added user story – Only take photos in the moment, don't add pictures from stored photos on device
 
+**-Formatting of Comments**  
+    For individual Bars – most recent with best comment at top  
+    Main wall - most popular comments from all bars come first  
+
+**-Other Notes**  
+    Proximity posting not important at current moment – hard for people to ask questions from home
