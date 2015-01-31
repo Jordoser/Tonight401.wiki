@@ -1,5 +1,9 @@
 # Meeting Minutes
+[[Meeting 1|internal-ref]]  
+[[Meeting 2|internal-ref]]  
+[[Meeting 3|internal-ref]]  
 
+[Meeting 1]
 ## Meeting 1
 Client Meeting  
 Jan 16, 2015
@@ -57,6 +61,7 @@ Nightlife app – cool/social media-ish
     How can implement ticket buying functionality?  
     How do we track these purchases?  
 
+[Meeting 2]
 ## Meeting 2
 Developer Meeting  
 Jan 23, 2015
@@ -72,6 +77,7 @@ Jan 23, 2015
     Need to ask client how he would like user comments sorted
 
 ## Meeting 3
+[Meeting 3]
 Client Meeting  
 Jan 30, 2015
 
