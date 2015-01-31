@@ -74,3 +74,11 @@ Jan 23, 2015
 ## Meeting 3
 Client Meeting  
 Jan 30, 2015
+
+**-Showed Storyboards to client**  
+    Wants to have web interface developed early  
+    Using Parse for first iteration of placing data in database. Own dashboard to come at later iteration  
+
+**-Client went over User Stories**  
+    added user story – Only take photos in the moment, don't add pictures from stored photos on device
+
