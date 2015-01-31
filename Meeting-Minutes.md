@@ -91,6 +91,6 @@ Jan 30, 2015
     Proximity posting not important at current moment – hard for people to ask questions about bar scene from home  
     Will try to implement location feature but also have to ability to turn on and off from backend  
 
-**-For future**
-    Will contact client once project reviews are done with other groups
+**-For future**  
+    Will contact client once project reviews are done with other groups  
     Discuss any adjustments that may need to be made
