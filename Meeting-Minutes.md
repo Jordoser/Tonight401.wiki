@@ -1,5 +1,5 @@
 # Meeting Minutes
-[Meeting 1](Meeting-Minutes#Meeting-3)  
+[Meeting 1](./Meeting-Minutes#Meeting-3)  
 [Meeting 2](#Meeting-2)  
 [Meeting 3](#Meeting-3) 
   
@@ -75,7 +75,7 @@ Jan 23, 2015
 **- Future considerations**  
     Need to ask client how he would like user comments sorted
 
-#Meeting 3
+## Meeting 3
 [Meeting 3]
 Client Meeting  
 Jan 30, 2015
