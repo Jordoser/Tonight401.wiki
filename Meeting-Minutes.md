@@ -88,4 +88,9 @@ Jan 30, 2015
     Main wall - most popular comments from all bars come first  
 
 **-Other Notes**  
-    Proximity posting not important at current moment – hard for people to ask questions from home
+    Proximity posting not important at current moment – hard for people to ask questions about bar scene from home  
+    Will try to implement location feature but also have to ability to turn on and off from backend  
+
+**-For future**
+    Will contact client once project reviews are done with other groups
+    Discuss any adjustments that may need to be made
