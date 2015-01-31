@@ -1,7 +1,7 @@
 # Meeting Minutes
-[Meeting 1](#meeting-1)  
-[Meeting 2](#meeting-2)  
-[Meeting 3](#meeting-3) 
+[Meeting 1 - 2015/01/16](#meeting-1)  
+[Meeting 2 - 2015/01/23](#meeting-2)  
+[Meeting 3 - 2015/01/30](#meeting-3) 
   
 ## Meeting 1
 Client Meeting  
