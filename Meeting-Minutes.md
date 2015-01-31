@@ -1,7 +1,7 @@
 # Meeting Minutes
 [Meeting 1](./Meeting-Minutes#Meeting-3)  
-[Meeting 2](#Meeting-2)  
-[Meeting 3](#Meeting-3) 
+[Meeting 2](#meeting-2)  
+[Meeting 3](#meeting-3) 
   
 ## Meeting 1
 Client Meeting  
