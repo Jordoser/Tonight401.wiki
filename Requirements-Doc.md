@@ -1,7 +1,7 @@
 # Requirements Document
 ## Tonight
 ### Project Overview
-Even though there are many online services that can detail the popularity of any location, it is difficult to figure out if a venue’s culture and services are right for you.  The project aims to create an application which allows users to find more information of the services of a venue such as the venues specials and hours for the night. The app will also allow users to interact with others locally, using bars and venues as “hubs” on an anonymous board. This app is primarily intended for adults between the ages of 18-33 that go to bars and nightclubs. This application is to be built for Android phones (and later iOS/iPhones) where the user can use the application to view the services of a venue or interact with those in a local area of the venue.
+Even though there are many online services that can detail the popularity of any location, it is difficult to figure out if a venue’s culture and services are right for you.  The project aims to create an application which allows users to find more information of the services of a venue such as the venues specials and hours for the week. The app will also allow users to interact with others locally, using bars and venues as “hubs” on an anonymous board. This app is primarily intended for adults between the ages of 18-33 that go to bars and nightclubs. Bar owners will apply and receive confirmation This application is to be built for Android phones (and later iOS/iPhones) where the user can use the application to view the services of a venue or interact with those in a local area of the venue.
 
 ### Product Backlog
 ###### Release Plan
@@ -27,6 +27,9 @@ R16 | As a user, I want to be able to post to a venue's wall only if I am at tha
 R17 | As a user, I want to be able to post photos only taken from the camera at the current moment. | 3 | Medium | 4
 R18 | As a user, I want to be able to see the most recent comments posted to a venue's wall at the top of that wall. | 2 | Medium | 4
 R19 | As a user, I want my phone's GPS to know which venue location I am at. | 3 | Medium | 5
+R20 | As a user, I want to see the ten most recent comments on a venue wall.| 5 | Medium | 4
+R21 | As a user, I want to be able to load older comments, the next ten most recent comments at a time. | 3 | Medium | 4
+R22 | As a user, I want to be able to refresh a venue's wall to see new comments that may have been posted. | 2 | Low | 5
 
 ### Planning
 
@@ -39,7 +42,7 @@ R19 | As a user, I want my phone's GPS to know which venue location I am at. | 3
 ![Sample  storyboard3] (http://i.imgur.com/5v7kH6M.jpg?1)
 ![Sample  storyboard4] (http://i.imgur.com/4FFh6ET.jpg?1)
 
-![Sample Animated Stroyboard] (http://i.imgur.com/dgEDSaI.gif)
+![Sample Animated Storyboard] (http://i.imgur.com/dgEDSaI.gif)
 
 ##### Web Dashboard
 
