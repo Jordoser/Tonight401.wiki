@@ -7,7 +7,7 @@ Even though there are many online services that can detail the popularity of any
 
 ID | User Story | Story Points
 --- | --------- | ---------------- 
-R01 | As a user, I want the application to run on Android devices. | 0
+R01 | As a user, I want the application to run on Android phones running Android 4.2 or higher. | 1
 R02 | As a user, I want to be able to view the venues located in any part of the city. | 5
 R03 | As a user, I want to see the details of a venue, including drink specials, location and hours of operation. | 3
 R04 | As a user, I want to post comments to a venue’s wall. | 4
