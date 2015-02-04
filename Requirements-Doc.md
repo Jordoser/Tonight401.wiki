@@ -43,7 +43,7 @@ R19 | As a user, I want my phone's GPS to know which venue location I am at. | 3
 
 ##### Web Dashboard
 
-![Web Dashboard] (https://flic.kr/p/r4azX5)
+![Web Dashboard] (https://farm8.staticflickr.com/7317/16444738902_9633850c69_h.jpg)
 
 ### Project Glossary
 Admin - The person managing the database of the application.  
