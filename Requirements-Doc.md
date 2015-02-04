@@ -1,7 +1,7 @@
 # Requirements Document
 ## Tonight
 ### Project Overview
-Even though there are many online services that can detail the popularity of any location, it is difficult to figure out if a venue’s culture and services are right for you.  The project aims to create an application which allows users to find more information of the services of a venue such as the venues specials and hours for the night. The app will also allow users to interact with others locally, using bars and venues as “hubs”. This app is primarily intended for adults between the ages of 18-33 that go to bars and nightclubs. This application is to be built for Android phones (and later iOS/iPhones) where the user can use the application to view the services of a venue or interact with those in a local area of the venue.
+Even though there are many online services that can detail the popularity of any location, it is difficult to figure out if a venue’s culture and services are right for you.  The project aims to create an application which allows users to find more information of the services of a venue such as the venues specials and hours for the night. The app will also allow users to interact with others locally, using bars and venues as “hubs” on an anonymous board. This app is primarily intended for adults between the ages of 18-33 that go to bars and nightclubs. This application is to be built for Android phones (and later iOS/iPhones) where the user can use the application to view the services of a venue or interact with those in a local area of the venue.
 
 ### Product Backlog
 ###### Release Plan
@@ -12,7 +12,7 @@ R01 | As a user, I want the application to run on Android phones running Android
 R02 | As a user, I want to be able to view the list of venues located in any part of the city. | 8 | High | 1
 R03 | As a user, I want to see the details of a venue, including drink specials, location and hours of operation. | 3 | Medium | 2
 R04 | As a user, I want to post comments to a venue’s wall. | 5 | High | 2
-R05 | As a user, I want to post comments without logging in. | 2 | Medium | 2
+R05 | As a user, I want to post comments to the anonymous board for a specific bar. | 2 | Medium | 2
 R06 | As a user, I want to be able to change my name whenever I want. | 2 | Low | 4
 R07 | As a user, I want to post photos and videos to the venue’s wall. | 8 | Medium | 3
 R08 | As a user, I want my chosen name and current venue to be posted along with my comment/photo/video. | 3 | Low | 5
