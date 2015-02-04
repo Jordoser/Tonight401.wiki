@@ -40,8 +40,11 @@ R19 | As a user, I want my phone's GPS to know which venue location I am at. | 3
 ![Sample  storyboard4] (http://i.imgur.com/4FFh6ET.jpg?1)
 
 ![Sample Animated Stroyboard] (http://i.imgur.com/dgEDSaI.gif)
+
 ##### Web Dashboard
-![Web Dashboard] (https://www.flickr.com/photos/89530376@N02/16444738902)
+
+![Web Dashboard] (https://flic.kr/p/r4azX5)
+
 ### Project Glossary
 Admin - The person managing the database of the application.  
 App - Application, and in our context, for Android devices. The user can view and interact with the app.  
