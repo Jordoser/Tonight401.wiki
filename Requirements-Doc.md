@@ -54,7 +54,7 @@ Service - In the context of a venue, a service is a non-material product that th
 User - The person having installed and interacting with the application on their mobile device.  
 Venue - a location where events occur and services are offered. In our context, this usually refers to bars and nightclubs.  
 Main Wall - The wall that is displayed upon startup of the app that shows the top comments from all the venues.  
-Venue Wall - The wall that is displayed when a specific venue is selected. It will display one top comment from the venue, followed by the ten most recent comments from that venue. Older comments can be loaded from that point. 
+Venue Wall - The wall that is displayed when a specific venue is selected. It will display one top comment from the venue, followed by the ten most recent comments from that venue. Older comments can be loaded from that point.  
 Liked Comments - The amount of likes vs. dislikes a comment received. Most liked comments become the most popular.
 
 
