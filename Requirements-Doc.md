@@ -1,30 +1,31 @@
 # Requirements Document
 ## Tonight
 ### Project Overview
-Even though there are many online services that can detail the popularity of any location, it is difficult to figure out if a venue’s culture and services are right for you.  The project aims to create an application which allows users to find more information of the services of a venue and interact with others locally, using bars and venues as “hubs”. This app is primarily intended for adults between the ages of 18-33 that go to bars and nightclubs. This application is to be built for Android phones (and later iOS/iPhones) where the user can use the application to access the services of a venue or interact with those in a local area of the venue.
+Even though there are many online services that can detail the popularity of any location, it is difficult to figure out if a venue’s culture and services are right for you.  The project aims to create an application which allows users to find more information of the services of a venue such as the venues specials and hours for the night. The app will also allow users to interact with others locally, using bars and venues as “hubs”. This app is primarily intended for adults between the ages of 18-33 that go to bars and nightclubs. This application is to be built for Android phones (and later iOS/iPhones) where the user can use the application to view the services of a venue or interact with those in a local area of the venue.
 
 ### Product Backlog
 
-ID | User Story | Story Points
---- | --------- | ---------------- 
+ID | User Story | Story Points | Priority | Iteration
+--- | --------- | ---------------- | -------- | -------------
 R01 | As a user, I want the application to run on Android phones running Android 4.2 or higher. | 1
-R02 | As a user, I want to be able to view the venues located in any part of the city. | 5
+R02 | As a user, I want to be able to view the list of venues located in any part of the city. | 8
 R03 | As a user, I want to see the details of a venue, including drink specials, location and hours of operation. | 3
-R04 | As a user, I want to post comments to a venue’s wall. | 4
+R04 | As a user, I want to post comments to a venue’s wall. | 5
 R05 | As a user, I want to post comments without logging in. | 2
 R06 | As a user, I want to be able to change my name whenever I want. | 2
-R07 | As a user, I want to post photos and videos to the venue’s wall. | 5
+R07 | As a user, I want to post photos and videos to the venue’s wall. | 8
 R08 | As a user, I want my chosen name and current venue to be posted along with my comment/photo/video. | 3
 R09 | As a user, I want my posts to be displayed with the time of the post. | 2
 R10 | As a user, I want to “like” a comment/photo/video that has been posted to a venue’s wall. | 3
-R11 | As a user, I want to be able to view the top comments/photos/videos from all venues on a main wall. | 4
-R12 | As an admin, I want to add new venues to the database using a dashboard through a web browser. | 4
+R11 | As a user, I want to be able to view the top comments/photos/videos from all venues on a main wall. | 5
+R12 | As an admin, I want to add new venues to the database using a dashboard through a web browser. | 5
 R13 | As an admin, I want to edit a venue’s information using a dashboard through a web browser. | 1
 R14 | As an admin, I want to delete a venue from the database using a dashboard through a web browser. | 1
-R15 | As a bar owner, I want to be able to hide selected posts on my own wall. | 5
-R16 | As a user, I want to be able to post to a venue's wall only if I am at that venue's location. | 4
+R15 | As a bar owner, I want to be able to hide selected posts on my own wall. | 8
+R16 | As a user, I want to be able to post to a venue's wall only if I am at that venue's location. | 5
 R17 | As a user, I want to be able to post photos only taken from the camera at the current moment. | 3
 R18 | As a user, I want to be able to see the most recent comments posted to a venue's wall at the top of that wall. | 2
+R19 | As a user, I want my phone's GPS to know which venue location I am at. | 3
 
 ### Planning
 ###### Release Plan
@@ -67,6 +68,6 @@ Venue - a location where events occur and services are offered. In our context, 
 
 
 ### Project Resources
-http://circleapp.com/  
-https://play.google.com/store/apps/details?id=com.discovercircle10&hl=en  
-https://parse.com/products/core
+http://circleapp.com/  - A design template  
+https://play.google.com/store/apps/details?id=com.discovercircle10&hl=en - Android version of circleapp.com  
+https://parse.com/products/core - Our database storage solution  
