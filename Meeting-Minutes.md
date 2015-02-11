@@ -108,6 +108,8 @@ Feb 6, 2015
     Parse connectivity  
 
 **-Preliminary Design of Database tables**  
+![Tables](https://farm9.staticflickr.com/8597/16503406131_afb04c329d_h.jpg)
+![Tables](https://farm8.staticflickr.com/7427/16318861139_4432ec0b30_h.jpg)
 
 **-Received feedback form TA**  
 R01 isn't really a user story, it's more of a design decision.  
