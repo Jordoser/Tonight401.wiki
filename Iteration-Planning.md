@@ -1,7 +1,15 @@
-Iteration 1  
+##Iteration 1  
 
 User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
 ---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
-R02 | Display main screen to display venues | Jan. 31 | Feb. 7 | 5 | | | | Frank
-R12 | Create the Database class and handle API for accessing it | Jan.31 | Feb. 13 | 12 | | | | Jeremy, Tarek
-R12 | Set up database, including deciding on the server and creating tables | Jan. 31 | Feb. 7 | 10 | | | | David, Jordan
+R01 | Display main screen to display venues | Jan. 31 | Feb. 7 | 5 | Feb. 4 | Feb. 6 | 5 | Frank
+R12 | Create the Database class and handle API for accessing it | Jan.31 | Feb. 13 | 12 | Feb. 9 | | | Jeremy, Tarek
+R12 | Set up database, including deciding on the server and creating tables | Jan. 31 | Feb. 7 | 10 | Feb. 4 | Feb. 7 | 6 | David, Jordan
+
+##Iteration 2
+User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
+---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
+R02 | Create Venue Wall displaying venue information including drink specials and hours. | Feb. 17 | Feb. 23 | 15 |||| Jordan David
+R03 | Add ability to post comments to database | Feb. 19 | Feb. 23 | 10 | | | | Jeremy 
+R04 | Add ability to input poster name and store latest poster name phone | Feb. 19 | Feb. 21 | 4 | | | | Tarek 
+R18 | Add ability to display 10 most recent comments on Venue wall | Feb. 23 | Feb. 27 | 8 | | | | Frank
