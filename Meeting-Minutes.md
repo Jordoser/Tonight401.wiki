@@ -1,7 +1,8 @@
 # Meeting Minutes
 [Meeting 1 - 2015/01/16](#meeting-1)  
 [Meeting 2 - 2015/01/23](#meeting-2)  
-[Meeting 3 - 2015/01/30](#meeting-3) 
+[Meeting 3 - 2015/01/30](#meeting-3)  
+[Meeting 4 - 2015/02/06](#meeting-4)  
   
 ## Meeting 1
 Client Meeting  
@@ -74,7 +75,7 @@ Jan 23, 2015
 **- Future considerations**  
     Need to ask client how he would like user comments sorted
 
-#Meeting 3
+## Meeting 3
 Client Meeting  
 Jan 30, 2015
 
@@ -97,3 +98,20 @@ Jan 30, 2015
 **-For future**  
     Will contact client once project reviews are done with other groups  
     Discuss any adjustments that may need to be made
+
+## Meeting 4
+Developer Meeting  
+Feb 6, 2015
+
+**-Reviewed Work Completed So Far**   
+    Android sliding bar interface  
+    Parse connectivity  
+
+**-Preliminary Design of Database tables**  
+
+**-Received feedback form TA**  
+R01 isn't really a user story, it's more of a design decision.  
+
+End of Sprint Checklist Info  
+Architecture = UML Diagram  
+Acceptance Tests, look for template online.  
