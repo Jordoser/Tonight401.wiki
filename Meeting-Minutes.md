@@ -132,5 +132,5 @@ Feb 15, 2015
 -Loss of connection will not allow posting – notify user that post was not sent  
 -test for connectivity before sending any post  
 
--next sprint will be brunt of work – most usability
+-next sprint will be brunt of work – most usability  
 -Should be done early in sprint, may have time to work on extras before next client meeting  
