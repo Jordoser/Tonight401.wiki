@@ -124,6 +124,7 @@ Client Meeting
 Feb 15, 2015
 
 -Live App Demo - Went well, client liked what he saw so far  
+
 *Client comments*  
 -Keep drawer loading from left. Start venue activity but transitioning from left through drawer  
 -Concerns about being able to bring GUI designer in and how hard editing will be  
