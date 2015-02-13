@@ -3,6 +3,7 @@
 [Meeting 2 - 2015/01/23](#meeting-2)  
 [Meeting 3 - 2015/01/30](#meeting-3)  
 [Meeting 4 - 2015/02/06](#meeting-4)  
+[Meeting 5 - 2015/02/13](#meeting-5)   
   
 ## Meeting 1
 Client Meeting  
@@ -117,3 +118,18 @@ R01 isn't really a user story, it's more of a design decision.
 End of Sprint Checklist Info  
 Architecture = UML Diagram  
 Acceptance Tests, look for template online.  
+
+## Meeting 5
+Client Meeting  
+Feb 15, 2015
+
+-Live App Demo - Went well, client liked what he saw so far  
+*Client comments*  
+-Keep drawer loading from left. Start venue activity but transitioning from left through drawer  
+-Concerns about being able to bring GUI designer in and how hard editing will be  
+-Tell user no internet connection – shut down app  
+-Loss of connection will not allow posting – notify user that post was not sent  
+-test for connectivity before sending any post  
+
+-next sprint will be brunt of work – most usability
+-Should be done early in sprint, may have time to work on extras before next client meeting  
