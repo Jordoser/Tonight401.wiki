@@ -13,3 +13,11 @@ R02 | Create Venue Wall displaying venue information including drink specials an
 R03 | Add ability to post comments to database | Feb. 19 | Feb. 23 | 10 | | | | Jeremy 
 R04 | Add ability to input poster name and store latest poster name phone | Feb. 19 | Feb. 21 | 4 | | | | Tarek 
 R18 | Add ability to display 10 most recent comments on Venue wall | Feb. 23 | Feb. 27 | 8 | | | | Frank
+
+
+##Iteration 3
+User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
+---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
+R05 | Allow posting of photos and videos through venue wall | Mar. 2 | Mar. 12 | 15 |||| Jeremy David
+R07 | Display the time of the comments, when they were posted to the wall | Mar. 2 | Mar. 4 | 3 | | | | Jordan
+R09 | Display comments on area walls by most liked comment | Mar. 2 | Mar. 9 | 8 | | | | Frank Tarek
