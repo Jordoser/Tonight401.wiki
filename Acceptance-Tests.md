@@ -26,6 +26,34 @@ ID  | R12
 **Instructions** | 1. Go to Venue object, 2. Click the checkmark next to the entry with the bar name of "The Rack", 3. Click the "- Row" button.
 **Expected Results** | The entry with "The Rack" should no longer exist. This should be reflected in the Android app, where there will no longer be a bar with the name "The Rack".
 
+ID  | R02
+--- | ---
+**Description** | As a user, I want to see the details of a venue, including drink specials, location and hours of operation.
+**Setup** | 1. Go to Parse, 2. Go to the Venue table, 3. Change Knoxville's drink specials, location, and hours of operation
+**Instructions** | 1. Go to Knoxville's wall in the Tonight app
+**Expected Results** | On the wall, the drink specials, locations and hours of operation should reflect what has been inputted into Parse.
+
+ID  | R03
+--- | ---
+**Description** |  As a user, I want to post comments to the anonymous board for a specific venue.
+**Setup** | 1. Go to the Parse database, 2. Go to the Venue table, 3. Create a new bar named "Hudson's"
+**Instructions** | 1. Open the Tonight app, 2. Go to Hudson's wall, 3. Post a new comment
+**Expected Results** | The comment should be displayed on the wall.
+
+ID  | R04
+--- | ---
+**Description** | As a user, I want to be able to change my name whenever I want.
+**Setup** | 1. Open the Tonight app
+**Instructions** |  1. Click the change name button, 2. Enter the name "George", 3. Post a new comment to Hudson's wall
+**Expected Results** | The new comment posted on Hudson's wall should have the name George attached.
+
+ID  | R18
+--- | ---
+**Description** | As a user, I want to see the ten most recent comments on a venue wall.
+**Setup** | 1. Go to Knoxville's wall, 2. Make ten new comments on Knoxville's wall
+**Instructions** | 1. Load Knoxville's wall
+**Expected Results** | Knoxville's wall should display the ten new comments that have been just created, in descending order based on time created.
+
 ID  | R
 --- | ---
 **Description** | 
