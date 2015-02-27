@@ -27,7 +27,7 @@ R16 | As a user, I want to be able to refresh a venue's wall to see new comments
 R17 | As a user, I want my phone's GPS to know which venue location I am at. | 3 | Medium | 5
 R18 | As a user, I want to see the ten most recent comments on a venue wall. | 5 | Medium | 2
 R19 | As a user, I want to be able to load older comments, the next ten most recent comments at a time. | 3 | Medium | 4
-R20 | As a user, I want the app to close after 3 seconds on the splash screen and display a toast message when there is no internet connection to the Parse database. | 1 | Medium | 3
+R20 | As a user, I want the app to close after 3 seconds on the splash screen and display a toast message when there is no internet connection to the Parse database. | 3 | Medium | 3
 
 ### Planning
 
