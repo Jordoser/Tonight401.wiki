@@ -21,3 +21,4 @@ User story  | Activity | Planned start | Planned end | Planned hours | Actual st
 R05 | Allow posting of photos and videos through venue wall | Mar. 2 | Mar. 12 | 15 |||| Jeremy David
 R07 | Display the time of the comments, when they were posted to the wall | Mar. 2 | Mar. 4 | 3 | | | | Jordan
 R09 | Display comments on area walls by most liked comment | Mar. 2 | Mar. 9 | 8 | | | | Frank Tarek
+R20 | Check for internet connection upon opening the app, and exit when no connection detected | Mar. 2 | Mar. 5 | 3 | | | | Jordan
