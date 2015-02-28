@@ -3,8 +3,8 @@
 User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
 ---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
 R01 | Display main screen to display venues | Jan. 31 | Feb. 7 | 5 | Feb. 4 | Feb. 6 | 5 | Frank
-R12 | Create the Database class and handle API for accessing it | Jan.31 | Feb. 13 | 12 | Feb. 9 | Feb.13 | 15| Jeremy, Tarek
-R12 | Set up database, including deciding on the server and creating tables | Jan. 31 | Feb. 7 | 10 | Feb. 4 | Feb. 7 | 6 | David, Jordan
+R12 | Create the Database class and handle API for accessing it | Jan.31 | Feb. 13 | 12 | Feb. 9 | Feb.13 | 12 | Jeremy, Tarek
+R12 | Set up database, including deciding on the server and creating tables | Jan. 31 | Feb. 7 | 10 | Feb. 4 | Feb. 7 | 8 | David, Jordan
 
 ##Iteration 2
 User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
