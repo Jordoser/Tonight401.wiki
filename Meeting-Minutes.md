@@ -3,7 +3,8 @@
 [Meeting 2 - 2015/01/23](#meeting-2)  
 [Meeting 3 - 2015/01/30](#meeting-3)  
 [Meeting 4 - 2015/02/06](#meeting-4)  
-[Meeting 5 - 2015/02/13](#meeting-5)   
+[Meeting 5 - 2015/02/13](#meeting-5)  
+[Meeting 6 - 2015/02/27](#meeting-5)   
   
 ## Meeting 1
 Client Meeting  
@@ -121,16 +122,35 @@ Acceptance Tests, look for template online.
 
 ## Meeting 5
 Client Meeting  
-Feb 15, 2015
+Feb 13, 2015
 
 -Live App Demo - Went well, client liked what he saw so far  
 
 *Client comments*  
--Keep drawer loading from left. Start venue activity but transitioning from left through drawer  
--Concerns about being able to bring GUI designer in and how hard editing will be  
--Tell user no internet connection – shut down app  
--Loss of connection will not allow posting – notify user that post was not sent  
--test for connectivity before sending any post  
+- Keep drawer loading from left. Start venue activity but transitioning from left through drawer  
+- Concerns about being able to bring GUI designer in and how hard editing will be  
+- Tell user no internet connection – shut down app  
+- Loss of connection will not allow posting – notify user that post was not sent  
+- test for connectivity before sending any post  
 
 -next sprint will be brunt of work – most usability  
 -Should be done early in sprint, may have time to work on extras before next client meeting  
+
+## Meeting 6  
+Client Meeting    
+Feb 27, 2015  
+
+Demoed app for client - Seemed happy at way things were flowing so far
+
+*Client comments*  
+- Reminder for placing picture at the top behind bar information display  
+- info button to be placed in bar description block  
+- With no internet connection – let user know and exit app <- new user requirement  
+
+Discussed with clients some web based coding techniques and design philsophies
+
+*Colors*  
+White/Teal/Grey/Pink  
+www.robinhood.com - as an example of colour schemes  
+kayak app – as an example of functionality  
+hex codes too come  
