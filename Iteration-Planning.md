@@ -17,9 +17,9 @@ R18 | Add ability to display 10 most recent comments on Venue wall | Feb. 23 | F
 ##Iteration 3
 User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
 ---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
-R05 | Create interface for the user to upload photos or videos to comments | Mar. 2 | Mar. 10 | 10 |||| David Jeremy
-R05 | Force limitations on videos and images being uploaded  | Mar. 8 | Mar. 12 | 5 |||| Jeremy
-R07 | Display the time of the comments, when they were posted to the wall | Mar. 2 | Mar. 4 | 3 | | | | Jordan
-R09 | Create adapter for displaying comments on the main wall| Mar. 2 | Mar. 7 | 4 | | | | Tarek
-R09 | Display comments on the main wall sorted by number of likes | Mar. 7 | Mar. 12 | 4| | | | Frank
-R20 | Check for internet connection upon opening the app, and exit when no connection detected | Mar. 2 | Mar. 5 | 3 | | | | Jordan
+R05 | Create interface for the user to upload photos or videos to comments | Mar. 2 | Mar. 10 | 20 |||| David Jeremy
+R05 | Force limitations on videos and images being uploaded  | Mar. 8 | Mar. 12 | 10 |||| Jeremy
+R07 | Display the time of the comments, when they were posted to the wall | Mar. 2 | Mar. 4 | 6 | | | | Jordan
+R09 | Create adapter for displaying comments on the main wall| Mar. 2 | Mar. 7 | 8 | | | | Tarek
+R09 | Display comments on the main wall sorted by number of likes | Mar. 7 | Mar. 12 | 8 | | | | Frank
+R20 | Check for internet connection upon opening the app, and exit when no connection detected | Mar. 2 | Mar. 5 | 6 | | | | Jordan
