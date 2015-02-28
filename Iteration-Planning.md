@@ -9,11 +9,10 @@ R12 | Set up database, including deciding on the server and creating tables | Ja
 ##Iteration 2
 User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
 ---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
-R02 | Create Venue Wall displaying venue information including drink specials and hours. | Feb. 17 | Feb. 23 | 16 |||| Jordan David
+R02 | Create Venue Wall displaying venue information including drink specials and hours. | Feb. 17 | Feb. 23 | 16 | Feb. 17 | Feb. 20 | 9 | Jordan David
 R03 | Add ability to post comments to database | Feb. 19 | Feb. 23 | 10 | Feb. 24 | Feb. 26 | 9 | Jeremy 
 R04 | Add ability to input poster name and store latest poster name phone | Feb. 19 | Feb. 21 | 4 | Feb. 18 | Feb. 18 | 3 | Tarek 
 R18 | Add ability to display 10 most recent comments on Venue wall | Feb. 23 | Feb. 27 | 8 | Feb. 18 | Feb. 23 | 8 | Frank
-
 
 ##Iteration 3
 User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
