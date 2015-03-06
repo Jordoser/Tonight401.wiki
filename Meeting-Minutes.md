@@ -4,7 +4,8 @@
 [Meeting 3 - 2015/01/30](#meeting-3)  
 [Meeting 4 - 2015/02/06](#meeting-4)  
 [Meeting 5 - 2015/02/13](#meeting-5)  
-[Meeting 6 - 2015/02/27](#meeting-5)   
+[Meeting 6 - 2015/02/27](#meeting-6)   
+[Meeting 7 - 2015/03/06](#meeting-7)
   
 ## Meeting 1
 Client Meeting  
@@ -147,10 +148,25 @@ Demoed app for client - Seemed happy at way things were flowing so far
 - info button to be placed in bar description block  
 - With no internet connection – let user know and exit app <- new user requirement  
 
-Discussed with clients some web based coding techniques and design philsophies
+Discussed with clients some web based coding techniques and design philosophies
 
 *Colors*  
 White/Teal/Grey/Pink  
 www.robinhood.com - as an example of colour schemes  
 kayak app – as an example of functionality  
-hex codes too come  
+hex codes too come 
+
+## Meeting 7  
+Developer Meeting    
+Mar 06, 2015 
+
+Reviewed progress on current sprint.  
+Slightly ahead of schedule for sprint.  
+
+Tasks currently incomplete:
+* uploading videos and photos 
+* checking for internet connectivity 
+* move username button from main screen to comment bar on venue screen
+* Enforce photo/video size limitations
+* Create function to return venue name when given venue ID
+* Reset text color bug <- for Jordan 
