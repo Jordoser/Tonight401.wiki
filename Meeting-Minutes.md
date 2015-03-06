@@ -171,3 +171,5 @@ Tasks currently incomplete:
 * Enforce photo/video size limitations
 * Create function to return venue name when given venue ID
 * Reset text color bug <- for Jordan 
+
+Make sure to upload both this weeks acceptance tests as well as next weeks at the end of this sprint
