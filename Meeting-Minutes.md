@@ -167,6 +167,7 @@ Tasks currently incomplete:
 * uploading videos and photos 
 * checking for internet connectivity 
 * move username button from main screen to comment bar on venue screen
+* display current username above post when posting 
 * Enforce photo/video size limitations
 * Create function to return venue name when given venue ID
 * Reset text color bug <- for Jordan 
