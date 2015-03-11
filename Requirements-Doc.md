@@ -21,10 +21,10 @@ R10 | As an admin, I want to add new venues to the database using a dashboard th
 R11 | As an admin, I want to edit a venue’s information using a dashboard through a web browser. | 1 | High | 1
 R12 | As an admin, I want to delete a venue from the database using a dashboard through a web browser. | 1 | Low | 1
 R13 | As a bar owner, I want to be able to hide selected posts on my own wall. | 8 | Low (Optional) | 5
-R14 | As a user, I want to be able to post **photos** to a venue's wall only if I am at that venue's location. | 5 | Low (Optional) | **4**
+R14 | As a user, I want to be able to post **photos** to a venue's wall only if I am at that venue's location. | 5 | Low (Optional) | **5**
 R15 | As a user, I want to be able to post photos only taken from the camera at the current moment. | 3 | Medium | 4
 R16 | As a user, I want to be able to refresh a venue's wall to see new comments that may have been posted. | 2 | Low | 4
-R17 | As a user, I want my phone's GPS to know which venue location I am at. | 3 | Medium | 4
+R17 | As a user, I want my phone's GPS to know which venue location I am at. | 3 | Medium | **4**
 R18 | As a user, I want to see the ten most recent comments on a venue wall. | 5 | Medium | 2
 R19 | As a user, I want to be able to load older comments, the next ten most recent comments at a time. | 3 | Medium | **3**
 R20 | As a user, I want the app to close after 3 seconds on the splash screen and display a toast message when there is no internet connection to the Parse database. | 3 | Medium | 3
