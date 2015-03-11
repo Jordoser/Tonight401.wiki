@@ -60,6 +60,48 @@ ID  | R18
 
 # Sprint 3
 
+ID  | R05
+--- | ---
+**Description** | Create interface for the user to upload photos or videos to comments
+**Setup** | 1. Go to the Parse database, 2. Go to the Venue table, 3. Create a new bar named "Hudson's"
+**Instructions** | 1. Open the Tonight app, 2. Go to Hudson's wall, 3. Post a new comment and press the button to attach an image.
+**Expected Results** | The camera app should open to allow the user to take a picture to be attached.
+
+ID  | R05
+--- | ---
+**Description** | Force limitations on videos and images being uploaded
+**Setup** | 1. Go to the Parse database, 2. Go to the Venue table, 3. Create a new bar named "Hudson's"
+**Instructions** | 1. Open the Tonight app, 2. Go to Hudson's wall, 3. Post a new comment and press the button to attach an image.
+**Expected Results** | The image attached should be resized to be under 250x250 pixels and videos should be under 10 seconds.
+
+ID  | R07
+--- | ---
+**Description** | Display the time of the comments, when they were posted to the wall
+**Setup** | 1. Go to the Parse database, 2. Go to the Venue table, 3. Create a new bar named "Hudson's"
+**Instructions** | 1. Open the Tonight app, 2. Go to Hudson's wall, 3. Post a new comment
+**Expected Results** | The time of the newly posted comment should display "0 seconds ago". Time of post for any other comments should reflect their time of post as well.
+
+ID  | R09
+--- | ---
+**Description** | Create adapter for displaying comments on the main wall
+**Setup** | 1. Go to the "Hudson's" venue page, 2. Create 10 new comments on the wall
+**Instructions** | 1. Open the Tonight app, 2. Go to the main wall, 3. Go to the Whyte wall
+**Expected Results** | The 10 comments should appear on both the main wall and the Whyte wall.
+
+ID  | R09
+--- | ---
+**Description** | Display comments on the main wall sorted by number of likes
+**Setup** | 1. Go to the "Hudson's" venue page, 2. Create 10 new comments on the wall, 3. Go to the Parse Dashboard, 4. Give one comment 1 like
+**Instructions** | 1. Open the Tonight app, 2. Go to the main wall
+**Expected Results** | The comment with 1 like should appear above the rest of the comment.
+
+ID  | R20
+--- | ---
+**Description** | Check for internet connection upon opening the app, and exit when no connection detected
+**Setup** | N/A
+**Instructions** | 1. Turn on your phone's internet connection, 2. Open the Tonight app, 3. Close the Tonight app, 4. Turn off your phone's internet connection, 5. Open the Tonight app
+**Expected Results** | The splash screen should transition to the main activity/main wall if there is an internet connection, and exit when there is no internet connection.
+
 # Sprint 4
 
 # Sprint 5
