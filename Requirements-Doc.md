@@ -13,7 +13,7 @@ R02 | As a user, I want to see the details of a venue, including drink specials,
 R03 | As a user, I want to post comments to the anonymous board for a specific venue. | 5 | High | 2
 R04 | As a user, I want to be able to change my name whenever I want. | 2 | Low | 2
 R05 | As a user, I want to post photos and videos to the venue’s wall. | 8 | Medium | 3
-R06 | As a user, I want my chosen name and current venue to be posted along with my comment/photo/video on the venue's wall. | 3 | Low | **3**
+R06 | As a user, I want my chosen name and current venue to be posted along with my comment/photo/video on the venue's wall. | 3 | Low | ***3***
 R07 | As a user, I want my posts to be displayed with the time of the post. | 2 | Low | 3
 R08 | As a user, I want to “like” or "dislike" a comment/photo/video that has been posted to a venue’s wall. | 3 | Medium | 4
 R09 | As a user, I want to be able to view the most liked comments/photos/videos from all venues on a main wall. | 5 | Medium | 3
@@ -21,16 +21,16 @@ R10 | As an admin, I want to add new venues to the database using a dashboard th
 R11 | As an admin, I want to edit a venue’s information using a dashboard through a web browser. | 1 | High | 1
 R12 | As an admin, I want to delete a venue from the database using a dashboard through a web browser. | 1 | Low | 1
 R13 | As a bar owner, I want to be able to hide selected posts on my own wall. | 8 | Low (Optional) | 5
-R14 | As a user, I want to be able to post **photos** to a venue's wall only if I am at that venue's location. | 5 | Low (Optional) | **5**
+R14 | As a user, I want to be able to post ***photos*** to a venue's wall only if I am at that venue's location. | 5 | Low (Optional) | ***5***
 R15 | As a user, I want to be able to post photos only taken from the camera at the current moment. | 3 | Medium | 4
 R16 | As a user, I want to be able to refresh a venue's wall to see new comments that may have been posted. | 2 | Low | 4
-R17 | As a user, I want my phone's GPS to know which venue location I am at. | 3 | Medium | **4**
+R17 | As a user, I want my phone's GPS to know which venue location I am at. | 3 | Medium | ***4***
 R18 | As a user, I want to see the ten most recent comments on a venue wall. | 5 | Medium | 2
 R19 | As a user, I want to be able to load older comments, the next ten most recent comments at a time. | 3 | Medium | **3**
 R20 | As a user, I want the app to close after 3 seconds on the splash screen and display a toast message when there is no internet connection to the Parse database. | 3 | Medium | 3
-**R21** | **As a bar owner, I want to have a separate app to monitor my venue's wall.** | **8** | **Medium** | **4**
+***R21*** | ***As a bar owner, I want to have a separate app to monitor my venue's wall.*** | ***8*** | ***Medium*** | ***4***
 
-_Above changes in bold_
+_Above changes in_ ***bold***
 
 ### Planning
 
