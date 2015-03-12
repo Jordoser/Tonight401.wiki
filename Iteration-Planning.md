@@ -28,9 +28,9 @@ R20 | Check for internet connection upon opening the app, and exit when no conne
 User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
 ---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
 R08 | Create Like and Dislike Buttons on comments on venue and main walls | | | ||||
-R08 | Add incremental like and dislike functionality to the buttons | | | | | | | 
+R08 | Add incremental like and dislike functionality to the buttons | | | | | | | Tarek 
 R08 | Clicking the like or dislike button will refresh the comment to display the current liked value | | | | | | | 
-R15 | Ensure that photos may only be uploaded from the moment, not from the users library | | | | | | | 
-R16 | Be able to refresh the main/venue wall of comments by scrolling all the way up | | | | | | | 
-R17 | Enable GPS data recognition and store gps location data on device | | | | | | | 
+R15 | Ensure that photos may only be uploaded from the moment, not from the users library | | | | | | | David
+R16 | Be able to refresh the main/venue wall of comments by scrolling all the way up | | | | | | | Frank
+R17 | Enable GPS data recognition and store gps location data on device | | | | | | | Jordan
 R21 | Create separate app for bar owners that allows login and display's their walls | | | | | | |
