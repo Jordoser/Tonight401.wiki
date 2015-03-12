@@ -27,10 +27,10 @@ R20 | Check for internet connection upon opening the app, and exit when no conne
 ##Iteration 4
 User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
 ---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
-R06 | Create interface for the user to upload photos or videos to comments | | | ||||
 R08 | Create Like and Dislike Buttons on comments on venue and main walls | | | ||||
 R08 | Add incremental like and dislike functionality to the buttons | | | | | | | 
 R08 | Clicking the like or dislike button will refresh the comment to display the current liked value | | | | | | | 
+R15 | Ensure that photos may only be uploaded from the moment, not from the users library | | | | | | | 
 R16 | Be able to refresh the main/venue wall of comments by scrolling all the way up | | | | | | | 
-R09 | Display comments on the main wall sorted by number of likes | | | | | | | 
-R20 | Check for internet connection upon opening the app, and exit when no connection detected | | | | | | |
+R17 | Enable GPS data recognition and store gps location data on device | | | | | | | 
+R21 | Create separate app for bar owners that allows login and display's their walls | | | | | | |
