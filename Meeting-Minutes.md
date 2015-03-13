@@ -5,7 +5,8 @@
 [Meeting 4 - 2015/02/06](#meeting-4)  
 [Meeting 5 - 2015/02/13](#meeting-5)  
 [Meeting 6 - 2015/02/27](#meeting-6)   
-[Meeting 7 - 2015/03/06](#meeting-7)
+[Meeting 7 - 2015/03/06](#meeting-7)  
+[Meeting 8 - 2015/03/13](#meeting-8)  
   
 ## Meeting 1
 Client Meeting  
@@ -173,3 +174,20 @@ Tasks currently incomplete:
 * Reset text color bug <- for Jordan 
 
 Make sure to upload both this weeks acceptance tests as well as next weeks at the end of this sprint
+
+## Meeting 8  
+Client Meeting    
+Mar 13, 2015
+
+Client did not show up for the meeting in eHub.  
+
+A list of questions were sent to the client that we had regarding the app.  
+- How would you like comments to physically appear within the app? Something along the lines of how twitter looks?  
+- To show implementation of the GPS functionality, we thought that we could allow posts from anywhere but only allow photos/videos to be posted if you were at the venue. Is this a good idea?  
+- To allow bar owners the ability to delete posts, we've thought about creating a second app that would be  specifically for them. Eventually, you could monetize this app and sell deletes for the bar owners.  
+- How do we want to differentiate between bars that have the same name? (Hudson's, Brewhouse etc...) Three possible options:
+    1. Subtext with location beside logo
+    2. Color coordination between areas and venues
+    3. Make a sub-menu when a venue is selected that has multiple locations
+
+Personally, the team believes that the third option would be the cleanest.
