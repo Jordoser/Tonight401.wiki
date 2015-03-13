@@ -153,6 +153,20 @@ ID  | R21
 **Instructions** | 1. From the admin app, login with the username "knoxville_admin"
 **Expected Results** | The app should allow access, and allow the user to edit details for their given bar.
 
+ID  | R22
+--- | ---
+**Description** | Create a new activity for the user to comment from.
+**Setup** | N/A
+**Instructions** | 1. Open the Tonight app, 2. Go to Hudson's venue wall, 3. Attempt to create a new comment
+**Expected Results** | By attempting to create a new comment, the user should be brought to a new activity for typing text instead of being an inline text view.
+
+ID  | R23
+--- | ---
+**Description** | Create sub-drawers for the bars that have more than one location.
+**Setup** | 1. Go to the Parse dashboard, 2. Create multiple "Hudson's", one at Whyte and one at South.
+**Instructions** | 1. Open the Tonight app, 2. From the side drawer, press on the "Hudson's" option
+**Expected Results** | A sub-drawer should appear under the Hudson's option, listing both Whyte and South as options.
+
 # Sprint 5
 
 ID  | R
