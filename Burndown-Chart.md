@@ -8,4 +8,6 @@
 ![Iteration 2 Burndown Hours](http://i.imgur.com/1ut0dFT.png)
 ![Iteration 2 Burndown Chart](https://docs.google.com/spreadsheets/d/1zV5s9e5v7Jt9Ip8Y9YMfhBt1QSOqStE3uFNh7FNql5I/pubchart?oid=1117988104&format=image)
 
+## Iteration 3
+![Iteration 3 Burndown Hours](https://cloud.githubusercontent.com/assets/5530116/6648834/5412c2aa-c9a4-11e4-8966-5c9741b250c4.PNG)
 ![Iteration 3 Burndown Chart](https://docs.google.com/spreadsheets/d/1zV5s9e5v7Jt9Ip8Y9YMfhBt1QSOqStE3uFNh7FNql5I/pubchart?oid=523254781&format=image)
