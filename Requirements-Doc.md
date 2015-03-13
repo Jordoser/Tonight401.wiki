@@ -29,7 +29,7 @@ R18 | As a user, I want to see the ten most recent comments on a venue wall. | 5
 R19 | As a user, I want to be able to load older comments, the next ten most recent comments at a time. | 3 | Medium | ***3***
 R20 | As a user, I want the app to close after 3 seconds on the splash screen and display a toast message when there is no internet connection to the Parse database. | 3 | Medium | 3
 ***R21*** | ***As a bar owner, I want to have a separate app to monitor my venue's wall.*** | ***8*** | ***Medium*** | ***4***
-***R22*** | ***As a user, I want creating a comment to be done on a separate screen from the Venue wall*** | ***5*** | ***Medium*** | ***4***
+***R22*** | ***As a user, I want to be able to create a comment on a separate screen from the Venue wall*** | ***5*** | ***Medium*** | ***4***
 ***R23*** | ***As a user, I want to be able to select a specific location from venue's that have more then one location. (ie. Hudsons, Brewhouse, etc...)*** | ***5*** | ***Medium*** | ***4***
 _Above changes in_ ***bold***
 
