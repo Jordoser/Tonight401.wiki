@@ -31,5 +31,7 @@ R08 | Create Like and Dislike Buttons on comments on venue and main walls to inc
 R08 | Clicking the like or dislike button will refresh the comment to display the current liked value | Mar. 21 | Mar. 24 | 5 | | | | Tarek
 R16 | Be able to refresh the main/venue wall of comments by scrolling all the way up | Mar. 15 | Mar. 22 | 8 | | | | Frank
 R17 | Enable GPS data recognition and store gps location data on device | Mar. 16 | Mar. 25 | 8 | | | | Jordan
-R21 | Create separate app for bar owners that allows login and display's their walls | Mar. 16 | Mar. 25 | | | | | David
+R21 | Create separate app for bar owners that allows login and displays their walls | Mar. 16 | Mar. 25 | | | | | David
+R22 | Create a new activity for the user to comment from | | | | | | | Jeremy
+R23 | Create sub-drawers for the bars that have more than one location | | | | | | | Jeremy
 R05 | Force limitations on videos and images being uploaded | | | | | | | Jeremy
