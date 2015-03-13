@@ -104,6 +104,55 @@ ID  | R20
 
 # Sprint 4
 
+ID  | R08
+--- | ---
+**Description** | Create Like and Dislike Buttons on comments on venue and main walls.
+**Setup** | 1. Go to Knoxville's venue wall, 2. Create a new comment on the wall
+**Instructions** | 1. Open the Tonight app, 2. Go to Knoxville's wall
+**Expected Results** | A like and dislike button, represented by arrows pointing up and down, should appear on the side of each post.
+
+ID  | R08
+--- | ---
+**Description** | Add incremental like and dislike functionality to the buttons.
+**Setup** | 1. Go to Knoxville's venue wall, 2. Create a new comment on the wall
+**Instructions** | 1. Open the Tonight app, 2. Go to Knoxville's wall, 3. Press the like button, 4. Press the dislike button
+**Expected Results** | After step 3, the amount of likes should increment by one. After step 4, the amount of likes should decrease by one.
+
+ID  | R08
+--- | ---
+**Description** | Clicking the like or dislike button will refresh the comment to display the current liked value.
+**Setup** | 1. Go to Knoxville's venue wall, 2. Create a new comment on the wall
+**Instructions** | 1. Open the Tonight app, 2. Go to Knoxville's wall, 3. Press the like button, 4. Press the dislike button
+**Expected Results** | After step 3, the amount of likes should increment by one. After step 4, the amount of likes should decrease by one.
+
+ID  | R15
+--- | ---
+**Description** | Ensure that photos may only be uploaded from the moment, not from the users library.
+**Setup** | N/A
+**Instructions** | 1. Go to Knoxville's wall, 2. Create a new comment, 3. Before submitting the comment, attach a photo to the comment using the button next to submit
+**Expected Results** | The app should redirect the user to the camera app rather than a selection dialog to choose what photo to upload. The user is then able to either take a photo or video from their camera.
+
+ID  | R16
+--- | ---
+**Description** | Be able to refresh the main/venue wall of comments by scrolling all the way up.
+**Setup** | 1. Go to Knoxville's wall, 2. Create a new comment on that wall
+**Instructions** | 1. From a different device, create a new comment on Knoxville's wall, 2. From the first device, scroll all the way up until a refresh indicator appears.
+**Expected Results** | The new comment from the second device should appear on the comment list on the first device.
+
+ID  | R17
+--- | ---
+**Description** | Enable GPS data recognition and store GPS location data on device.
+**Setup** | 1. Enable GPS on the device
+**Instructions** | 1. Open the Tonight app, 2. Go to Knoxville's wall, 3. Post a new comment
+**Expected Results** | An indicator should appear on the status bar indicating that the GPS location is being accessed.
+
+ID  | R21
+--- | ---
+**Description** | Create separate app for bar owners that allows login and display's their walls.
+**Setup** | 1. Go to the Parse database, 2. Create a new user with the username "knoxville_admin" and give it a pointer to Knoxville's
+**Instructions** | 1. From the admin app, login with the username "knoxville_admin"
+**Expected Results** | The app should allow access, and allow the user to edit details for their given bar.
+
 # Sprint 5
 
 ID  | R
