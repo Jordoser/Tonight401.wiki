@@ -32,6 +32,6 @@ R08 | Clicking the like or dislike button will refresh the comment to display th
 R16 | Be able to refresh the main/venue wall of comments by scrolling all the way up | Mar. 15 | Mar. 22 | 8 | | | | Frank
 R17 | Enable GPS data recognition and store gps location data on device | Mar. 16 | Mar. 25 | 8 | | | | Jordan
 R21 | Create separate app for bar owners that allows login and displays their walls | Mar. 16 | Mar. 25 | | | | | David
-R22 | Create a new activity for the user to comment from | | | | | | | Jeremy
-R23 | Create sub-drawers for the bars that have more than one location | | | | | | | Jeremy
-R05 | Force limitations on videos and images being uploaded | | | | | | | Jeremy
+R22 | Create a new activity for the user to comment from | Mar. 18 | Mar. 27 | | | | | David
+R23 | Create sub-drawers for the bars that have more than one location | Mar. 19 | Mar. 26 | 8 | | | | Jeremy
+R05 | Force limitations on videos and images being uploaded | Mar. 16 | Mar. 18 | 4 | | | | Jeremy
