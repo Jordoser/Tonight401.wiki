@@ -18,7 +18,7 @@ R18 | Add ability to display 10 most recent comments on Venue wall | Feb. 23 | F
 User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
 ---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
 R05 | Create interface for the user to upload photos or videos to comments | Mar. 2 | Mar. 10 | 20 | Mar. 3 | Mar. 11 | 10 | David Jeremy
-R05 | Force limitations on videos and images being uploaded  | Mar. 8 | Mar. 12 | 10 |||| Jeremy
+R05 | Force limitations on videos and images being uploaded  | Mar. 8 | Mar. 12 | 10 | Mar. 13 | Continued in next sprint | ? | Jeremy
 R07 | Display the time of the comments, when they were posted to the wall | Mar. 2 | Mar. 4 | 6 | Mar. 3 | Mar. 3 | 4 | Jordan
 R09 | Create adapter for displaying comments on the main wall| Mar. 2 | Mar. 7 | 8 | Mar. 2 | Mar. 7 | 8 | Tarek + Jeremy
 R09 | Display comments on the main wall sorted by number of likes | Mar. 7 | Mar. 12 | 8 | Mar. 2 | Mar. 6 | 8 | Frank
@@ -27,12 +27,9 @@ R20 | Check for internet connection upon opening the app, and exit when no conne
 ##Iteration 4
 User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
 ---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
-R08 | Create Like and Dislike Buttons on comments on venue and main walls | Mar. 16 | Mar. 18 | 5 |||| Tarek
-R08 | Add incremental like and dislike functionality to the buttons | Mar. 18 | Mar. 21 | 5 | | | | Tarek 
-R08 | Clicking the like or dislike button will refresh the comment to display the current liked value | | | | | | | Tarek
-R15 | Ensure that photos may only be uploaded from the moment, not from the users library |  | | | | | | David
+R08 | Create Like and Dislike Buttons on comments on venue and main walls to increment Parse database | Mar. 16 | Mar. 18 | 5 |||| Tarek
+R08 | Clicking the like or dislike button will refresh the comment to display the current liked value | Mar. 21 | Mar. 24 | 5 | | | | Tarek
 R16 | Be able to refresh the main/venue wall of comments by scrolling all the way up | Mar. 15 | Mar. 22 | 8 | | | | Frank
 R17 | Enable GPS data recognition and store gps location data on device | Mar. 16 | Mar. 25 | 8 | | | | Jordan
-R21 | Create separate app for bar owners that allows login and display's their walls | | | | | | | David
-R22 | Create a new activity for the user to comment from | | | | | | | Jeremy
-R23 | Create sub-drawers for the bars that have more than one location | | | | | | | Jeremy
+R21 | Create separate app for bar owners that allows login and display's their walls | Mar. 16 | Mar. 25 | | | | | David
+R05 | Force limitations on videos and images being uploaded | | | | | | | Jeremy
