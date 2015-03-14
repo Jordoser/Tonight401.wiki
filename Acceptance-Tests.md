@@ -109,7 +109,7 @@ ID  | R08
 **Description** | Create Like and Dislike Buttons on comments on venue and main walls.
 **Setup** | 1. Go to Knoxville's venue wall, 2. Create a new comment on the wall
 **Instructions** | 1. Open the Tonight app, 2. Go to Knoxville's wall
-**Expected Results** | A like and dislike button, represented by arrows pointing up and down, should appear on the side of each post.
+**Expected Results** | A like and dislike button, represented by triangles pointing up and down, should appear on the bottom of each post.
 
 ID  | R08
 --- | ---
