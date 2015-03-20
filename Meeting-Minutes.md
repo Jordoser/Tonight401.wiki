@@ -7,6 +7,7 @@
 [Meeting 6 - 2015/02/27](#meeting-6)   
 [Meeting 7 - 2015/03/06](#meeting-7)  
 [Meeting 8 - 2015/03/13](#meeting-8)  
+[Meeting 9 - 2015/03/20](#meeting-9) 
   
 ## Meeting 1
 Client Meeting  
@@ -191,3 +192,18 @@ A list of questions were sent to the client that we had regarding the app.
     3. Make a sub-menu when a venue is selected that has multiple locations
 
 Personally, the team believes that the third option would be the cleanest.
+
+## Meeting 9  
+Developer Meeting    
+Mar 20, 2015
+
+Discussed team progress 
+- Secondary app is coming along, a little buggy at the moment
+- Refresh likes is done
+- Comment Activity is done functionality wise
+- Geolocation for comment pictures should be done
+
+Made mock-up for how we want voting to look (will be based on client approval)  
+![Rating?](https://farm8.staticflickr.com/7586/16687310448_b06dd2727e_o.jpg)
+
+Look at adding JUnit testing for source code - Helpful for future teams who want to work with code
