@@ -33,5 +33,10 @@ R16 | Be able to refresh the main/venue wall of comments by scrolling all the wa
 R17 | Enable GPS data recognition and store gps location data on device | Mar. 16 | Mar. 25 | 8 | Mar. 14 | Mar. 14 | 5 | Jordan
 R21 | Create separate app for bar owners that allows login and displays their walls | Mar. 20 | Mar. 27 | 8 | Mar. 16 | Mar. 24 | 8 | Frank, Tarek
 R22 | Create a new activity for the user to comment from | Mar. 18 | Mar. 27 | 8 | Mar. 16 | Mar. 21 | 8 | David
-R23 | Create sub-drawers for the bars that have more than one location | Mar. 19 | Mar. 26 | 8 | Mar. 25 | Mar. 26 | | Jeremy
+R23 | Create sub-drawers for the bars that have more than one location | Mar. 19 | Mar. 26 | 8 | Mar. 25 | Postponed | | Jeremy
 R05 | Force limitations on videos and images being uploaded | Mar. 16 | Mar. 18 | 4 | Mar. 23 | Mar. 24 | 4 | Jeremy
+
+##Iteration 5
+User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
+---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
+R23 | Create sub-drawers for the bars that have more than one location | Mar. 25 | Mar. 31 | 12 | | | | Jeremy
