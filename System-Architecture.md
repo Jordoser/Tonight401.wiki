@@ -5,4 +5,4 @@
 ##Sprint 3
 ![](https://cloud.githubusercontent.com/assets/6363392/6607467/a8d457fa-c804-11e4-9d0b-c1926afbd61c.png)
 ##Sprint 4
-![](https://cloud.githubusercontent.com/assets/6363392/6835352/bca31f22-d2ff-11e4-8e54-2a5947af9cee.png)
+![](https://cloud.githubusercontent.com/assets/6363392/6835432/589701d2-d300-11e4-8f3c-745f0a131b35.png)
