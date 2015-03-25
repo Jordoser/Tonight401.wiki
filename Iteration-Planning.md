@@ -27,11 +27,11 @@ R20 | Check for internet connection upon opening the app, and exit when no conne
 ##Iteration 4
 User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
 ---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
-R08 | Create Like and Dislike Buttons on comments on venue and main walls to increment Parse database | Mar. 16 | Mar. 18 | 5 |||| Tarek
-R08 | Clicking the like or dislike button will refresh the comment to display the current liked value | Mar. 21 | Mar. 24 | 5 | | | | Tarek
-R16 | Be able to refresh the main/venue wall of comments by scrolling all the way up | Mar. 15 | Mar. 22 | 8 | | | | Frank
+R08 | Create Like and Dislike Buttons on comments on venue and main walls to increment Parse database | Mar. 16 | Mar. 18 | 5 | Mar. 16 | Mar. 16 | 2.5 | Tarek
+R08 | Clicking the like or dislike button will refresh the comment to display the current liked value | Mar. 21 | Mar. 24 | 5 | Mar. 16 | Mar.16 | 2.5 | Tarek
+R16 | Be able to refresh the main/venue wall of comments by scrolling all the way up | Mar. 15 | Mar. 22 | 8 | Mar. 17 | Mar. 18 | 8 | Frank
 R17 | Enable GPS data recognition and store gps location data on device | Mar. 16 | Mar. 25 | 8 | | | | Jordan
-R21 | Create separate app for bar owners that allows login and displays their walls | Mar. 20 | Mar. 27 | 8 | | | | Frank
-R22 | Create a new activity for the user to comment from | Mar. 18 | Mar. 27 | 8 | | | | David
-R23 | Create sub-drawers for the bars that have more than one location | Mar. 19 | Mar. 26 | 8 | | | | Jeremy
-R05 | Force limitations on videos and images being uploaded | Mar. 16 | Mar. 18 | 4 | | | | Jeremy
+R21 | Create separate app for bar owners that allows login and displays their walls | Mar. 20 | Mar. 27 | 8 | Mar. 16 | Mar. 24 | 8 | Frank, Tarek
+R22 | Create a new activity for the user to comment from | Mar. 18 | Mar. 27 | 8 | Mar. 16 | Mar. 21 | 8 | David
+R23 | Create sub-drawers for the bars that have more than one location | Mar. 19 | Mar. 26 | 8 | Mar. 25 | Mar. 26 | | Jeremy
+R05 | Force limitations on videos and images being uploaded | Mar. 16 | Mar. 18 | 4 | Mar. 23 | Mar. 24 | 4 | Jeremy
