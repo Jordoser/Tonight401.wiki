@@ -169,6 +169,13 @@ ID  | R23
 
 # Sprint 5
 
+ID  | R23
+--- | ---
+**Description** | Create sub-drawers for the bars that have more than one location.
+**Setup** | 1. Go to the Parse dashboard, 2. Create multiple "Hudson's", one at Whyte and one at South.
+**Instructions** | 1. Open the Tonight app, 2. From the side drawer, press on the "Hudson's" option
+**Expected Results** | A sub-drawer should appear under the Hudson's option, listing both Whyte and South as options.
+
 ID  | R
 --- | ---
 **Description** | 
