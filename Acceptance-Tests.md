@@ -176,9 +176,23 @@ ID  | R23
 **Instructions** | 1. Open the Tonight app, 2. From the side drawer, press on the "Hudson's" option
 **Expected Results** | A sub-drawer should appear under the Hudson's option, listing both Whyte and South as options.
 
-ID  | R
+ID  | R05
 --- | ---
-**Description** | 
-**Setup** | 
-**Instructions** | 
-**Expected Results** | 
+**Description** | Create function to allow compression of video and uploading to Parse in comment
+**Setup** | N/A
+**Instructions** | 1. Open the Tonight app, 2. Go to Knoxville's wall, 3. Record a video to the maximum length and comment and post it to the wall
+**Expected Results** | Parse should be able to accept the video, and going to the dashboard and opening the video from a computer should result in the same video that was recorded.
+
+ID  | R24
+--- | ---
+**Description** | Create ability of sorting of comments in secondary app for bar owners	
+**Setup** | 1. Go to the Parse dashboard, 2. Create a new user with the name knoxville_admin, and password of "knoxville" and associate it with Knoxville's bar ID.
+**Instructions** | 1. Open the Tonight Bar Owner app, 2. Login as knoxville_admin, 3. Click the spinner to choose to sort by likes, 4. Use the spinner to sort by dislikes, 5. Use the spinner to sort by most recent
+**Expected Results** | The comments in the list should then be sorted in the order that was selected in the spinner.
+
+ID  | R25
+--- | ---
+**Description** | Create JUnit tests for application classes
+**Setup** | N/A
+**Instructions** | 1. Run the JUnit tests
+**Expected Results** | All tests should pass
