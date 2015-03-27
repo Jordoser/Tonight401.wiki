@@ -31,6 +31,8 @@ R20 | As a user, I want the app to close after 3 seconds on the splash screen an
 R21 | As a bar owner, I want to have a separate app to monitor my venue's wall. | 8 | Medium | 4
 R22 | As a user, I want to be able to create a comment on a separate screen from the Venue wall | 5 | Medium | 4
 R23 | As a user, I want to be able to select a specific location from venue's that have more then one location. (ie. Hudsons, Brewhouse, etc...) | 5 | Medium | ***5***
+***R24*** | ***As a bar owner, I want to be able to sort through the comments on my venue wall multiple ways (date, votes, etc.)*** | ***3*** | ***Low*** | ***5***
+***R25*** | ***As a future developer, I want to have JUnit testing implemented to ensure application functionality*** | ***5*** | ***Medium*** | ***5***
 _Above changes in_ ***bold***
 
 ### Planning
