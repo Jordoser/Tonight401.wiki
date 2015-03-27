@@ -184,12 +184,17 @@ Client did not show up for the meeting in eHub.
 
 A list of questions were sent to the client that we had regarding the app.  
 - How would you like comments to physically appear within the app? Something along the lines of how twitter looks?  
-- To show implementation of the GPS functionality, we thought that we could allow posts from anywhere but only allow photos/videos to be posted if you were at the venue. Is this a good idea?  
-- To allow bar owners the ability to delete posts, we've thought about creating a second app that would be  specifically for them. Eventually, you could monetize this app and sell deletes for the bar owners.  
+_Wants comments to look facebook like_
+- To show implementation of the GPS functionality, we thought that we could allow posts from anywhere but only allow photos/videos to be posted if you were at the venue. Is this a good idea?   
+_Client thought this would be a great idea_ 
+- To allow bar owners the ability to delete posts, we've thought about creating a second app that would be  specifically for them. Eventually, you could monetize this app and sell deletes for the bar owners.   
+_Client thought this also would be excellent_
 - How do we want to differentiate between bars that have the same name? (Hudson's, Brewhouse etc...) Three possible options:
     1. Subtext with location beside logo
     2. Color coordination between areas and venues
     3. Make a sub-menu when a venue is selected that has multiple locations
+
+_Client agreed option #3 would be the cleanest_
 
 Personally, the team believes that the third option would be the cleanest.
 
