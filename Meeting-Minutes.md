@@ -8,6 +8,7 @@
 [Meeting 7 - 2015/03/06](#meeting-7)  
 [Meeting 8 - 2015/03/13](#meeting-8)  
 [Meeting 9 - 2015/03/20](#meeting-9) 
+[Meeting 10 - 2015/03/27](#meeting-10) 
   
 ## Meeting 1
 Client Meeting  
@@ -219,16 +220,18 @@ Mar 27, 2015
 
 The day before the meeting, our client informed us that he couldn't make the meeting. We would be meeting with another member of the scout group: Kyle.
 
-Bugs we ran into while demoing the app
--Venue page refreshing before posting to Parse is complete
--Pictures posted sideways bug?
--Another possible bug - bar name appearing improperly? (Can't replicate at the moment)
+Bugs we ran into while demoing the app  
+- Venue page refreshing before posting to Parse is complete  
+- Pictures posted sideways bug?  
+- Another possible bug - bar name appearing improperly? (Can't replicate at the moment)  
 
 Things that should be done for the end of sprint 5  
--Refine GPS location data
--Implement Video playing at low quality
--Add sorting to bar owner app
--Increase usability of name change button and refresh typing prompt
+- Refine GPS location data  
+- Implement Video playing at low quality  
+- Add sorting to bar owner app  
+- Increase usability of name change button and refresh typing prompt  
+- Sort by number of upvotes but display both numbers of upvotes and downvotes  
+- Create user story for JUnit testing  
 
--Sort by number of upvotes but display both numbers of upvotes and downvotes
--Create user story for JUnit testing
+
+Planning on meeting with client early next week to finalize our last sprint.
