@@ -212,3 +212,23 @@ Made mock-up for how we want voting to look (will be based on client approval)
 ![Rating?](https://farm8.staticflickr.com/7586/16687310448_b06dd2727e_o.jpg)
 
 Look at adding JUnit testing for source code - Helpful for future teams who want to work with code
+
+## Meeting 10 
+Client Meeting    
+Mar 27, 2015
+
+The day before the meeting, our client informed us that he couldn't make the meeting. We would be meeting with another member of the scout group: Kyle.
+
+Bugs we ran into while demoing the app
+-Venue page refreshing before posting to Parse is complete
+-Pictures posted sideways bug?
+-Another possible bug - bar name appearing improperly? (Can't replicate at the moment)
+
+Things that should be done for the end of sprint 5  
+-Refine GPS location data
+-Implement Video playing at low quality
+-Add sorting to bar owner app
+-Increase usability of name change button and refresh typing prompt
+
+-Sort by number of upvotes but display both numbers of upvotes and downvotes
+-Create user story for JUnit testing
