@@ -7,8 +7,8 @@
 [Meeting 6 - 2015/02/27](#meeting-6)   
 [Meeting 7 - 2015/03/06](#meeting-7)  
 [Meeting 8 - 2015/03/13](#meeting-8)  
-[Meeting 9 - 2015/03/20](#meeting-9) 
-[Meeting 10 - 2015/03/27](#meeting-10) 
+[Meeting 9 - 2015/03/20](#meeting-9)  
+[Meeting 10 - 2015/03/27](#meeting-10)   
   
 ## Meeting 1
 Client Meeting  
