@@ -8,7 +8,8 @@
 [Meeting 7 - 2015/03/06](#meeting-7)  
 [Meeting 8 - 2015/03/13](#meeting-8)  
 [Meeting 9 - 2015/03/20](#meeting-9)  
-[Meeting 10 - 2015/03/27](#meeting-10)   
+[Meeting 10 - 2015/03/27](#meeting-10)
+[Meeting 11 - 2015/03/31](#meeting-11)   
   
 ## Meeting 1
 Client Meeting  
@@ -235,3 +236,20 @@ Things that should be done for the end of sprint 5
 
 
 Planning on meeting with client early next week to finalize our last sprint.
+
+## Meeting 11 
+Replacement Client Meeting    
+Mar 31, 2015
+
+-UI makeover to be done by graphic designer
+-continue with the UI design for votes: display both numbers
+-pictures to be uploaded from bar owner app for background on venue walls ****
+-video to be finished
+-colours are fine for now: looking for complete makeover once app is handed off
+-loading more comments bug – app may crash 
+-images scaling bug? Check to see what is causing large white space under pictures
+-in comments scale pictures to fit width of screen
+-photo posting is crashing app on the phone
+-Discussed the way that the app runs, and displays information
+	-Clients wanted a better background on how android app function
+-Will put up APACHE licensing for application
