@@ -39,7 +39,7 @@ R05 | Force limitations on videos and images being uploaded | Mar. 16 | Mar. 18 
 ##Iteration 5
 User story  | Activity | Planned start | Planned end | Planned hours | Actual start | Actual end | Actual hours | Assigned to
 ---------- | -------- | ------------- | ----------- | -------------- | ------------ | ---------- | ------------- | ------
-R23 | Create sub-drawers for the bars that have more than one location | Mar. 25 | Mar. 31 | 12 | | | | Jeremy
-R05 | Create function to allow compression of video and uploading to Parse in comment | Mar. 29 | Apr. 4 | 8 |||| Tarek
-R24 | Create ability of sorting of comments in secondary app for bar owners | Mar. 29 | Apr. 1 | 8 |||| Frank 
-R25 | Create JUnit tests for application classes | Mar. 30 | Apr. 7 | 12 |||| Jordan & David
+R23 | Create sub-drawers for the bars that have more than one location | Mar. 25 | Mar. 31 | 12 | Apr.3 | Apr.8 | 16 | Jeremy
+R05 | Create function to allow compression of video and uploading to Parse in comment | Mar. 29 | Apr. 4 | 8 | N/A | N/A | N/A | Tarek
+R24 | Create ability of sorting of comments in secondary app for bar owners | Mar. 29 | Apr. 1 | 8 | Mar.31 | Apr.4 | 8 | Frank 
+R25 | Create JUnit tests for application classes | Mar. 30 | Apr. 7 | 12 | Apr.3 | Apr.10 | 5 | Jordan & David
