@@ -130,6 +130,8 @@ https://parse.com/products/core - Our database storage solution
 ![](https://cloud.githubusercontent.com/assets/6363392/6835432/589701d2-d300-11e4-8f3c-745f0a131b35.png)
 ![](https://farm8.staticflickr.com/7680/17099371181_ec639602c8_o.jpg)
 
+This app can be built by cloning this repository and loading it into Android Studio. The APK will be created from the sources there. For further development, this repository should be forked and the forked repository can then be loaded into Android Studio.
+
 ##Acceptance Tests
 
 ID  | R01
