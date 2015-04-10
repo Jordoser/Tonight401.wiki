@@ -17,4 +17,5 @@
 ![Iteration 4 Burndown Chart](https://docs.google.com/spreadsheets/d/1zV5s9e5v7Jt9Ip8Y9YMfhBt1QSOqStE3uFNh7FNql5I/pubchart?oid=1759029811&format=image)
 
 ## Iteration 5
+![Iteration 5 Burndown Hours](https://cloud.githubusercontent.com/assets/5530116/7093240/94c91142-df74-11e4-82c0-fd83b1d31da4.png)
 ![Iteration 5 Burndown Chart](https://docs.google.com/spreadsheets/d/1zV5s9e5v7Jt9Ip8Y9YMfhBt1QSOqStE3uFNh7FNql5I/pubchart?oid=589532651&format=image)
