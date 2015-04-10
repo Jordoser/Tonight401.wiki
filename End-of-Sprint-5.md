@@ -30,7 +30,7 @@ R24 | As a bar owner, I want to be able to sort through the comments on my venue
 R25 | As a future developer, I want to have JUnit testing implemented to ensure application functionality | 5 | Medium | 5
 _Above changes in_ ***bold***  
 
-###User stroies left to implement
+###User stories left to implement
 ID | User Story | Reason Left | Story Points | Priority | Iteration
 --- | --------- |---------| ---------------- | -------- | -------------
 R26 | As a user, and want to be able to post video's to a venue's wall | Restrictive database size meant loading a storing videos would be difficult| 5 | Low | 6
@@ -334,3 +334,19 @@ ID  | R25
 **Setup** | N/A
 **Instructions** | 1. Run the JUnit tests
 **Expected Results** | All tests should pass
+
+
+ID  | R26
+--- | ---
+**Description** | Allow uploading and viewing of videos to a venue page
+**Setup** | N/A
+**Instructions** | 1. Go to Knoxville's bar page, 2. Create a new comment, 3. Choose to take a video, 4. Post the comment
+**Expected Results** | The video should be a part of the newly posted comment, and should be viewable by tapping the video.
+
+
+ID  | R27
+--- | ---
+**Description** | Allow bar owners to choose their own background for their own venue page from the bar owner app
+**Setup** | N/A
+**Instructions** | 1. Login as "knoxville_admin" with password "knoxville_admin", 2. Choose "Upload background", 3. Choose a picture
+**Expected Results** | From the main Tonight app, the background for Knoxville should now be the newly uploaded picture.
