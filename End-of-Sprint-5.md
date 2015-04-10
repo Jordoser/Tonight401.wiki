@@ -81,7 +81,7 @@ Mar 31, 2015
 
 ## Burndown Info
 ###Release Burndown Chart
-
+![Burndown Data](https://cloud.githubusercontent.com/assets/5530116/7093411/3293cd1c-df76-11e4-8b60-cee1e5425575.png)
 ![Burndown Chart](https://docs.google.com/spreadsheets/d/1zV5s9e5v7Jt9Ip8Y9YMfhBt1QSOqStE3uFNh7FNql5I/pubchart?oid=250221175&format=image)
 
 ###Iteration Burndown Chart
