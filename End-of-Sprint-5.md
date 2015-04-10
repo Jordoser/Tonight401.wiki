@@ -85,7 +85,7 @@ Mar 31, 2015
 ![Burndown Chart](https://docs.google.com/spreadsheets/d/1zV5s9e5v7Jt9Ip8Y9YMfhBt1QSOqStE3uFNh7FNql5I/pubchart?oid=250221175&format=image)
 
 ###Iteration Burndown Chart
-![Iteration 5 Burndown Hours](https://cloud.githubusercontent.com/assets/5530116/6878384/9fc95fd4-d4a2-11e4-88f9-e946272d339a.PNG)
+![Iteration 5 Burndown Hours](https://cloud.githubusercontent.com/assets/5530116/7093240/94c91142-df74-11e4-82c0-fd83b1d31da4.png)
 ![Iteration 5 Burndown Chart](https://docs.google.com/spreadsheets/d/1zV5s9e5v7Jt9Ip8Y9YMfhBt1QSOqStE3uFNh7FNql5I/pubchart?oid=589532651&format=image)
 
 ## Requirements Document
